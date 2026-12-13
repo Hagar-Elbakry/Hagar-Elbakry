@@ -76,12 +76,14 @@ My journey started with the basics of **Computer Science, Problem Solving** and 
 
 ### GitHub Analytics
 
-<p align="center">
-<a href="https://github.com/Hagar-Elbakry">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Hagar-Elbakry&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Hagar-Elbakry&layout=compact&langs_count=8&theme=algolia"/>
+<div align="center">
+
+![](https://github-readme-stats.vercel.app/api?username=Hagar-Elbakry&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=Hagar-Elbakry&theme=dracula&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Hagar-Elbakry&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+	
 </a>
-</p>
+</div>
 
 ---
 
